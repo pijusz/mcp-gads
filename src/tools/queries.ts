@@ -124,8 +124,7 @@ segments.click_type, segments.conversion_action
 Standard:  WHERE segments.date DURING LAST_7_DAYS
            WHERE segments.date DURING LAST_14_DAYS
            WHERE segments.date DURING LAST_30_DAYS
-           WHERE segments.date DURING LAST_90_DAYS
-Custom:    WHERE segments.date BETWEEN '2025-01-01' AND '2025-01-31'
+Custom:    WHERE segments.date BETWEEN '2025-01-01' AND '2025-01-31'  (use this for 60 or 90 days, DURING has no option for them)
 Today:     WHERE segments.date DURING TODAY
 Yesterday: WHERE segments.date DURING YESTERDAY
 
